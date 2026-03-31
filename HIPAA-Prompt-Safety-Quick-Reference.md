@@ -2,7 +2,7 @@
 
 **Print this page. Post it near every workstation where AI tools are used.**
 
-A free resource from [NyxTools](https://nyxtools.gumroad.com) · LEW Enterprises LLC
+A free resource from [NyxTools](https://nyxtools.gumroad.com) · NyxTools
 
 ---
 
@@ -165,4 +165,4 @@ Replace all bracketed placeholders with your organization's information before p
 
 *This quick reference card is extracted from the HIPAA Prompt Safety Guidelines in the [Healthcare AI Governance Kit](https://nyxtools.gumroad.com). The full guidelines include de-identification checklists, platform-specific guidance, approved prompt templates, and real-world scenario walkthroughs.*
 
-*Copyright 2026 NyxTools · LEW Enterprises LLC. Free to use, share, and adapt with attribution. Licensed under MIT.*
+*Copyright 2026 NyxTools. Free to use, share, and adapt with attribution. Licensed under MIT.*
